@@ -2,7 +2,6 @@
 class Solution {
     public ListNode insertionSortList(ListNode head) {
 
-        // Dummy node for sorted list
         ListNode dummy = new ListNode(0);
 
         ListNode curr = head;
